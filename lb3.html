@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Метод дихотомії</title>
+    <link rel="stylesheet" href="lb3.1.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Розв'язувач рівнянь</h1>
+        <p>Метод дихотомії (ділення відрізка навпіл)</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Вхідні дані</h2>
+
+            <div class="equation">
+                ax² + bx + c = 0
+            </div>
+
+            <div class="fields">
+                <label>
+                    Коефіцієнт a
+                    <input type="number" id="a" value="-2" step="any">
+                </label>
+
+                <label>
+                    Коефіцієнт b
+                    <input type="number" id="b" value="6" step="any">
+                </label>
+
+                <label>
+                    Коефіцієнт c
+                    <input type="number" id="c" value="6" step="any">
+                </label>
+
+                <label>
+                    Ліва межа інтервалу
+                    <input type="number" id="left" value="0" step="any">
+                </label>
+
+                <label>
+                    Права межа інтервалу
+                    <input type="number" id="right" value="1" step="any">
+                </label>
+
+                <label>
+                    Точність
+                    <input type="number" id="eps" value="0.0001" min="0.000000001" step="any">
+                </label>
+            </div>
+
+            <div class="buttons">
+                <button onclick="calculate()">Знайти корінь</button>
+                <button class="secondary" onclick="resetData()">Скинути</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Результат обчислень</h2>
+            <div id="result" class="result">
+                Введіть дані та натисніть кнопку
+                «Знайти корінь».
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Аналітичний розв'язок</h2>
+            <div id="analytic">
+                Очікування обчислень...
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Журнал обчислень</h2>
+            <div id="log">
+                Тут будуть відображатися результати ітерацій.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Лабораторна робота №3</p>
+        <p>Метод дихотомії | HTML + CSS + JavaScript</p>
+    </footer>
+</div>
+
+<script src="lb3.js"></script>
+</body>
+</html>
